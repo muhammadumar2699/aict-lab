@@ -1,0 +1,10 @@
+let name = "Muhammad Umar";
+let rollNumber = "2601070";
+let semester = "1st";
+let department = "BS AI ML";
+
+console.log("Student Information");
+console.log("Name:", name);
+console.log("Roll Number:", rollNumber);
+console.log("Semester:", semester);
+console.log("Department:", department);
